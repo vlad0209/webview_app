@@ -67,8 +67,15 @@ class _MyHomePageState extends State<MyHomePage> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(child: WebViewWidget(controller: controller)),
+    return PopScope(
+      onPopInvokedWithResult: (bool didPop, Object? result) async {
+        if (await controller.canGoBack()) {
+          controller.goBack();
+        }
+      },
+      child: Scaffold(
+        body: SafeArea(child: WebViewWidget(controller: controller)),
+      ),
     );
   }
 }
