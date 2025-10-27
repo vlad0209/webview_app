@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
-const String homeUrl = 'https://flutter.dev';
-const String title = 'WebView Demo';
+const String homeUrl = 'https://practicetestgeeks.com/versant-practice-test-exam/';
+const String title = 'Versant Practice Test';
 
 void main() {
   runApp(const MyApp());
